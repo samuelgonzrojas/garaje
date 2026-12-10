@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
-  "apk": "https://github.com/samuelgonzrojas/garaje/releases/download/v1.5.1/garaje-1.5.1-arm64.apk",
-  "apk_universal": "https://github.com/samuelgonzrojas/garaje/releases/download/v1.5.1/garaje-1.5.1.apk",
-  "notes": "Mi coche: botones «Mi garaje» y «Añadir otro vehículo» para tener varios vehículos o cambiar de coche",
+  "version": "1.6.0",
+  "apk": "https://github.com/samuelgonzrojas/garaje/releases/download/v1.6.0/garaje-1.6.0-arm64.apk",
+  "apk_universal": "https://github.com/samuelgonzrojas/garaje/releases/download/v1.6.0/garaje-1.6.0.apk",
+  "notes": "Apunta una revisión con varios trabajos de una vez, y en el alta marca de golpe lo que se hizo en la última revisión. Los avisos que tocan a la vez llegan juntos. Además, importes como 1.200 € se leen bien y los números salen a la española.",
   "play_url": "https://play.google.com/store/apps/details?id=com.samuel.mantenimiento"
 }
